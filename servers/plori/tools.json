@@ -36,7 +36,7 @@
   },
   {
     "name": "x_search",
-    "description": "Search public X (Twitter) posts. The query accepts X search operators such as from:, since:, until:, min_faves: and filter:. Sort Top returns high-engagement posts and Latest returns recent ones. Returns posts with text, authors and engagement counts. Free for up to 1,000 calls per account per UTC day.",
+    "description": "Search public X (Twitter) posts. The query accepts X search operators such as from:, since:, until:, min_likes:, has:links and -is:retweet. Without since:, it searches the last 7 days. Sort Top returns the most relevant posts and Latest returns recent ones. Returns posts with text, authors and engagement counts. Each page has up to 10 posts. The first 20 posts per account per UTC day are free, then each post returned costs $0.005 from the prepaid balance.",
     "arguments": []
   }
 ]
